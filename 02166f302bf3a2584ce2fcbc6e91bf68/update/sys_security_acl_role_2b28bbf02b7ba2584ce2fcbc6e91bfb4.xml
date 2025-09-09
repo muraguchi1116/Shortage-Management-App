@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 08:45:12</sys_created_on>
+        <sys_id>2b28bbf02b7ba2584ce2fcbc6e91bfb4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_shortage_mgt_product_master.x_snc_shortage_mgt.user</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_security_acl display_value="x_snc_shortage_mgt_product_master">6328bbf02b7ba2584ce2fcbc6e91bf91</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_2b28bbf02b7ba2584ce2fcbc6e91bfb4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 08:45:12</sys_updated_on>
+        <sys_user_role display_value="x_snc_shortage_mgt.user" name="x_snc_shortage_mgt.user">004737302b7ba2584ce2fcbc6e91bf7c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

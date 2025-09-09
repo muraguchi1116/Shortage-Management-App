@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_source">
+    <sys_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_shortage_mgt_inventory_management">active=true</condition>
+        <group/>
+        <name>欠品予測対応アプリ - x_snc_shortage_mgt_inventory_managemen</name>
+        <roles/>
+        <source_table>x_snc_shortage_mgt_inventory_management</source_table>
+        <sys_class_name>sys_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 13:48:56</sys_created_on>
+        <sys_id>f0bd30492bbbe2584ce2fcbc6e91bf3b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>欠品予測対応アプリ - x_snc_shortage_mgt_inventory_managemen</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sys_search_source_f0bd30492bbbe2584ce2fcbc6e91bf3b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 13:48:56</sys_updated_on>
+    </sys_search_source>
+</record_update>

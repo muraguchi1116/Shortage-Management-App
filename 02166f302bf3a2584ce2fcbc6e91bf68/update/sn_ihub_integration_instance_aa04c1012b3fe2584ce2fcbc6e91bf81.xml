@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ihub_integration_instance">
+    <sn_ihub_integration_instance action="INSERT_OR_UPDATE">
+        <description>販売実績データのインポート</description>
+        <integration_table>sys_data_source</integration_table>
+        <integration_type>data_import</integration_type>
+        <internal_name/>
+        <name>Import Sales Hsitory</name>
+        <record_id>a204c1012b3fe2584ce2fcbc6e91bf83</record_id>
+        <sys_class_name>sn_ihub_integration_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 14:16:38</sys_created_on>
+        <sys_id>aa04c1012b3fe2584ce2fcbc6e91bf81</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Import Sales Hsitory</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_ihub_integration_instance_aa04c1012b3fe2584ce2fcbc6e91bf81</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 14:16:38</sys_updated_on>
+    </sn_ihub_integration_instance>
+</record_update>

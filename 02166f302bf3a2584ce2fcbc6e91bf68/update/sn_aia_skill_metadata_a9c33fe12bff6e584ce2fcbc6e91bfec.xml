@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_skill_metadata">
+    <sn_aia_skill_metadata action="INSERT_OR_UPDATE">
+        <description>このワークフローは、店舗の欠品予測分析依頼を受けてAIエージェントが自動的に対応します。店舗運営担当者や在庫管理者向けに、欠品リスクの早期発見と対策を支援します。</description>
+        <document_id>363377612bff6e584ce2fcbc6e91bf23</document_id>
+        <document_table>sn_aia_usecase</document_table>
+        <internal_name>global.x_snc_shortage_mgt.店舗欠品予測対応</internal_name>
+        <name>店舗欠品予測対応</name>
+        <sys_class_name>sn_aia_skill_metadata</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 16:21:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>a9c33fe12bff6e584ce2fcbc6e91bfec</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>店舗欠品予測対応</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_aia_skill_metadata_a9c33fe12bff6e584ce2fcbc6e91bfec</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 07:16:02</sys_updated_on>
+    </sn_aia_skill_metadata>
+</record_update>

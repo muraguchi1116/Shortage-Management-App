@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1d28f7f02b7ba2584ce2fcbc6e91bfbe" label="Product Master" max_length="40" name="x_snc_shortage_mgt_product_master" text_index="true" type="collection">
+        <element label="カテゴリー" max_length="40" name="category" type="string"/>
+        <element label="販売価格" max_length="40" name="price" type="integer"/>
+        <element label="製品名" max_length="40" name="product_name" type="string"/>
+        <element label="主要な仕入れ先Id" max_length="32" name="suppriers_id" reference="x_snc_shortage_mgt_suppliers" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="suppriers_id"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <agent display_value="店舗欠品の予測">af0171e92bbfea584ce2fcbc6e91bfdd</agent>
+        <description>製品の仕入れ先と最小発注数を抽出します。</description>
+        <display_output>false</display_output>
+        <document_status/>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Get Supplier And Minimum Order Units</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_processing_script/>
+        <pre_message/>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:41:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>60fc57612b7b6e584ce2fcbc6e91bfa0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Get Supplier And Minimum Order Units</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_60fc57612b7b6e584ce2fcbc6e91bfa0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 07:22:29</sys_updated_on>
+        <tool display_value="Get Supplier And Minimum Order Units">68fc9fed2b3b6e584ce2fcbc6e91bf31</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+    </sn_aia_agent_tool_m2m>
+</record_update>

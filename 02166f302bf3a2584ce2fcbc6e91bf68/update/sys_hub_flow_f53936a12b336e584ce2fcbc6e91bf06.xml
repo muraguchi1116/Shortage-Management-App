@@ -1,0 +1,2037 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=7602000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>日毎の製品販売個数を取得</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>get_daily_sales_unit</internal_name>
+        <label_cache>[{"name":"flow_variable.unit_variable","label":"フロー変数➛unit_variable","reference":"","reference_display":"","type":"string","base_type":"string","usedInstances":{"31d4ddf3-4265-4a27-935d-6253a4467672":["unit_variable-1"],"0a3baefd-5182-4ef1-ad56-38a736a181f1":["units-1"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"8a8c2559-2064-44f4-9e00-8ff1e059be81"}},{"name":"4b1c0140-81e2-4842-bb87-9170b07a70c9.item.sale_quantity","label":"3 - For Each➛Sales History Record➛販売数量","reference":"","reference_display":"販売数量","type":"integer","base_type":"integer","parent_table_name":"x_snc_shortage_mgt_sales_history","column_name":"sale_quantity","usedInstances":{"24cc07e3-bd59-4fd3-a16f-7650156bc977":["units-1"],"44cb61a7-5f8e-4ab5-97cb-28eb88254227":["unit_variable-1"],"31d4ddf3-4265-4a27-935d-6253a4467672":["unit_variable-1"]}},{"name":"flow_variable.iternum","label":"フロー変数➛IterNum","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"ccd59d85-d58e-49f2-ac6d-909c39552a84":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"3bad5b5d-2168-4632-9996-0b4d25efdb75"}},{"name":"subflow.storenum","label":"入力➛storeNum","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"5fc237d3-e08d-47b6-8f59-2e1d731d9183":["conditions"],"2d718593-8446-4cb6-97c1-92c0aa29999c":["iternum-0"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d825d41e-68e7-4831-a253-1ea7afff9651","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.productid","label":"入力➛productId","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"5fc237d3-e08d-47b6-8f59-2e1d731d9183":["conditions"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"dbe24700-0954-4c13-9ff9-efbdabd28943","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"5fc237d3-e08d-47b6-8f59-2e1d731d9183.Records","label":"1 - 複数のレコードの検索➛Sales History Records","reference":"x_snc_shortage_mgt_sales_history","reference_display":"Sales History","type":"records","base_type":"records","usedInstances":{"4b1c0140-81e2-4842-bb87-9170b07a70c9":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"5fc237d3-e08d-47b6-8f59-2e1d731d9183.Count","label":"1 - 複数のレコードの検索➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"f8da86b4-8593-4089-a42b-bed673faa563":["daycount-0"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4b1c0140-81e2-4842-bb87-9170b07a70c9.item.sale_date","label":"3 - For Each➛Sales History Record➛販売日","reference":"","reference_display":"販売日","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_shortage_mgt_sales_history","column_name":"sale_date","usedInstances":{"f83ca69f-0dc6-4583-bb83-c8a5a208051f":["condition"],"24cc07e3-bd59-4fd3-a16f-7650156bc977":["date-0"],"44cb61a7-5f8e-4ab5-97cb-28eb88254227":["date_variable-0"],"31d4ddf3-4265-4a27-935d-6253a4467672":["date_variable-0"]}},{"name":"flow_variable.date_variable","label":"フロー変数➛date_variable","reference":"","reference_display":"","type":"string","base_type":"string","usedInstances":{"31d4ddf3-4265-4a27-935d-6253a4467672":["date_variable-0"],"0a3baefd-5182-4ef1-ad56-38a736a181f1":["date-0"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"57f22b86-efbe-4468-bca4-6c51d437fe77"}}]</label_cache>
+        <master_snapshot>c63617e52bf76e584ce2fcbc6e91bf78</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Get Daily Sales Unit </name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:05:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f53936a12b336e584ce2fcbc6e91bf06</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Get Daily Sales Unit </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sys_hub_flow_f53936a12b336e584ce2fcbc6e91bf06</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>f53936a12b336e584ce2fcbc6e91bf06</documentkey>
+        <fieldname>annotation</fieldname>
+        <language>ja</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:05:33</sys_created_on>
+        <sys_id>713936a12b336e584ce2fcbc6e91bf07</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:05:33</sys_updated_on>
+        <tablename>sys_hub_flow</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_variable_value action="delete_multiple" query="document_key=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_f53936a12b336e584ce2fcbc6e91bf06^id=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT IN42397ee52b336e584ce2fcbc6e91bf97"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>f53936a12b336e584ce2fcbc6e91bf06</id>
+        <name>Get Daily Sales Unit </name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:05:33</sys_created_on>
+        <sys_id>42397ee52b336e584ce2fcbc6e91bf97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:05:33</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=42397ee52b336e584ce2fcbc6e91bf97"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT INa212c3692bb36e584ce2fcbc6e91bfcc,e212c3692bb36e584ce2fcbc6e91bfc7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=dbe24700-0954-4c13-9ff9-efbdabd28943</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>productid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>productId</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:23</sys_created_on>
+        <sys_id>a212c3692bb36e584ce2fcbc6e91bfcc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:44:23</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a212c3692bb36e584ce2fcbc6e91bfcc"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d825d41e-68e7-4831-a253-1ea7afff9651</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>storenum</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>storeNum</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:22</sys_created_on>
+        <sys_id>e212c3692bb36e584ce2fcbc6e91bfc7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:44:22</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e212c3692bb36e584ce2fcbc6e91bfc7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT IN1b464f692bf36e584ce2fcbc6e91bff8,3a1207692bb36e584ce2fcbc6e91bf16"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8a17c885-2ad7-44a7-9d49-321e27c0810e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>units</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Units</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 13:02:43</sys_created_on>
+        <sys_id>1b464f692bf36e584ce2fcbc6e91bff8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 13:02:43</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1b464f692bf36e584ce2fcbc6e91bff8"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=cfdf32c3-5255-437a-8139-c00220c233c9</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>date</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:23</sys_created_on>
+        <sys_id>3a1207692bb36e584ce2fcbc6e91bf16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:44:23</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3a1207692bb36e584ce2fcbc6e91bf16"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT IN4b1207692bb36e584ce2fcbc6e91bf2a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:24</sys_created_on>
+        <sys_id>4b1207692bb36e584ce2fcbc6e91bf2a</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:44:18</sys_updated_on>
+        <ui_id>5fc237d3-e08d-47b6-8f59-2e1d731d9183</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXW2sTQRT+K2WfQ9g0vdk3aSkKXsBKX2odZncmyeBkdp2Z7S0ENIGi+OKL+qKiIPggiC/6ouKPWa34LzyzM5usudREUmjxcc9lzncu35zZ7ZbHiLfqrdQWfB9XFleWfb9a9f2lpWqIK0FQXQoDP1gIvJIncJOCpcYBp/C5i3livveREiFSjUhqXKeoWddIYU4VajClI3kApoSpmOODLeexadRzl3rqsME4kVR4q9s7JS/GEgJpKr3V1oBqUqQcB5SDado9Srtf0u7TtPtuOAF9EPc+UaazsivO+6ZRzF2zikgSg8gveXRfU0EoQKlhrmjJa2JBcJZKLpEUk+uC9wUNJjSc6BnjfcUOIe6Kb+xqFJILqdX1PpErmBXX1rHGm1omoU6kMw0bEQupsmUhtIYTrteKMmtwPdYsEtbFpm29I540xTVbDq93QN4fkCQKQNDYJGqQuzRqm41o70aOcoOJrCZOyaMQ894X1lqyINEGT8ujnDbhINTEccxEHcUy2mWZM2BpluscPso1Hu1BUMXqooxDA7wMdcXlDZCvZ+ItLJnJ4iocA84AiHEYFGRbqKJEZqXcRSFPVKaQWCh7ltcueepArXGsVD9zKDm6mxjctg4uY2SLZlxCyWJ9EY7YpS65dmkiziz6/ZELI0GYQaEKxDHjTxEjZZE0AypvJXAKabVUEphKlDM1qNrt21AuAt0fb+sMGGm3h+l2anFmydusWjlvj1+8/v7505jyOdoOyXLarhUVjraVmdEWcjhPxIXgZ4+30zPRluAvdAyXTxywxf48KdhVyNaywMdh5kw94xNA6O2mztdsNz349epoHDI36jVGORm1oTaMYmBDzf+fG+pMDjoAIsh2jwnORPbcAKCnxQD/5Cv2wsCcZeNV2EdGhlU4zAM8l95/lHYezh1OzYgJIA0xIu18Sztv0u6z0XjzBZDNz+DlnwsdG6ozY0N1fjZsaPXy/aOqI5qQPzlNe3Ofw9wHD/rAXBacKu1RrJs6duVfYs+3h9ldnYrexUm0mvUTBnLGb9UxlC2d5h3RAFcXD1mCoz1G6lT3o+dWJNJ7mN8ZpXdTiPKGZemdwrt34UROL1X6tAX2IEkVNLD48K3AG2r4kqmUrHi6+2UCLHk5fn58fPzyeXr//fHzez/evD1+8mEcUHfDwCVA61mLilfM5Z7UzfvCDB+XZ3bj5j0bSce8defir3F2fNj5DUSXNyg9EQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4b1207692bb36e584ce2fcbc6e91bf2a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT IN031207692bb36e584ce2fcbc6e91bf2e,13a20be92bb36e584ce2fcbc6e91bfe3,13a20be92bb36e584ce2fcbc6e91bfe8,743587652bf36e584ce2fcbc6e91bf15,b83587652bf36e584ce2fcbc6e91bf12,c4448f612bf36e584ce2fcbc6e91bf63,e3468f692bf36e584ce2fcbc6e91bf61,f83587652bf36e584ce2fcbc6e91bf11"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0b1207692bb36e584ce2fcbc6e91bf2d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:24</sys_created_on>
+        <sys_id>031207692bb36e584ce2fcbc6e91bf2e</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>4b1c0140-81e2-4842-bb87-9170b07a70c9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51Sy27bMBD8F55tQY/EtnwLUATIIQ2QBLkUgUCRK5soRbJ82FEFXRKg31EU/TP/SJaW7BQ59iTt7O7MLHd7ooM3wbtHfeWc2Ciy/vY8I0JFDP97omgLZE2Eh9aRGdlRGWLc95cNy4slL+aQrvj8Ylkv5qvmspznkPFlkfEyWxXJPTBtuRsGbOXCGUm7p/9nYFshuYXJpKEWvXmwZN1/SvnOQCVpDRKFJgbsFxzDrORNmaUlK/JFkadpvrrI6kVRZzkvKPAF1p06D69/Dq9/D2+/Dm+/Ef70FFEEQ3umx080k6czAi8eFAfUa6h0MCMtVZx6bTuy9jYgYIHyOyW7c8VWKI90JNa+OPETubM0jYUN4GAMxuQ5rKb3HGG21YLBnfFCqxHxtJZTD9MytOrraD9uAhoapD9tApHgkA9M9BxdTJaah63e358Er4U6zjclpWZUniPqvRV18ODiNkBCi0RVS40RalMZq3fi2Ixe2mQjMUgaqfcoGq8uoSwaT/CJaHKN+Jcj/EStiFPcIg02D8fpqx8h6o5zTI6rcWgscMwK46+QbgeTueE5nu3I5Mb74MCEQ8HHiN2cjj0mOlyyYP9Ce22/R6sf2PAOAId+zzYDAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5ba20be92bb36e584ce2fcbc6e91bf97</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned>iternum</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:46:53</sys_created_on>
+        <sys_id>13a20be92bb36e584ce2fcbc6e91bfe3</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>2d718593-8446-4cb6-97c1-92c0aa29999c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8F55tQ5YtJfItQBHAQB5A6+ZSBAIfK5soRSoUacc1/O/dlWQlSPoDBXITZ7k7s8OBTszF0MTQbtxN2+qtZatfzxOmLWH4fWKW18BWTAfwNtZswvbcREIS/Fa6bQw/Pr2D5E4b5WEY1HCP/djLVqcPpXBsoDRcgMHOtQ2wxVtIrfA4v+JpIqBIhVjkkF0vJaSVFDKHYi6qgnjGThz+0An7pJQYCBhnO69ISTJh8BrAKkCuipsWJqzmVvHg/HFEPHD1aM0bsMNBOI7R5ddW/8HZy4TuVYBLSehr47EczOlhuXNawmMTtLM9ErgwQ490Jtb2oddPtkLFowkXWxGJLc6DhjSTiEFR9WPnDt8vhLfadusNReMkN+OJh+C1iAFaeomoNx+96aG7T+8BBmrkLGveNNpuy8a7ve54UHY92xo8zCrjDqiPAjTjknacoZt8dov4tw5+4l7Twvc4ZuD7afVLhDW990JwlYlMTdN5fj1d5ot0WhRFPk3EUqUZVEpcZezcmVu+RFqrt2kwpOw9xQut9LoJNyhhD8Pu52fKbM/eR7qL2L8C8xXtr2j/b9FWIHWLqjYkYX35b1PhiKnR8j10cP437fOGnf8CLlxXmAEGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1ba20be92bb36e584ce2fcbc6e91bfe7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>4b1c0140-81e2-4842-bb87-9170b07a70c9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:46:53</sys_created_on>
+        <sys_id>13a20be92bb36e584ce2fcbc6e91bfe8</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>ccd59d85-d58e-49f2-ac6d-909c39552a84</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2Uv2/TQBTH/5ebI+tsNxHNVglV6kAr0aoLVNbz3Tk5cb4zd+ekIcpQZWFgYGVAghEhMSGW/jmh/B28s500Ii1UiJEt932/vu/5o8yJqX1Ve3dmDpyTI02Gzy56ROqg4e850VAKMiTMaC69NDprhB6ZgKpDQHphj+tydfWGrq6+3Hz4evP2NYa5dJWC2fnvs9hYKm5FN7UCi70xkwznv4T8rBKZglwobHbqrdQjLJccXwWFIt5nMUuTQZpQmjzai/NBmscJT0FAinnrwh/vP36//oYGVstPq+W71fIzBu9bMIxE3a2HGcuDs5j2iLj0QnOB0wtQTvRICZqDN3a2UawAfqLVrTCW2mM7EpIvnXyFvZN+PyQWAtdkog1unll3wVZmYyOZOKmCwVbxkKuuhhlVl/q43SPcXhRQK7++PSq1w36iCqaDi85ScTo206frgYdSNwt2QWUYqM0LPJ4hr71w4dsIJUpslJVQVXicrLJmIpti9FJGI4WPqFBmikMDVBGwYDzCG0F0iPrjRj4HK8MWT7ANFrc2c3CSZQ2A2M5bXGHRnCV7WQdD7YLdKll7DUxwzMrKH+CciehcL3q79G6BO583DiediSggqutysXheU5pyugvxAyr+BdD70C/6Me3fDfTeYAfoOyC+n9/kD/yGiz8QX0rpf363+ZUuaznsdmuG/zW+F4HVdoJroeGCSYdGzoJ2tP6PDoEZAiDZtjQ19kVY4VZb/ASHZI4I7QUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7c3587652bf36e584ce2fcbc6e91bf14</block>
+        <comment>フロー変数に販売日と販売個数をセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned>date_variable,unit_variable</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>2421c4ae-ba9a-4ea4-8bb5-d65b8298cc3b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:57:55</sys_created_on>
+        <sys_id>743587652bf36e584ce2fcbc6e91bf15</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>31d4ddf3-4265-4a27-935d-6253a4467672</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XXWvbMBT9L3qOje3IH+lboRQK2wpr15dRjCRfNWKy7Npy2szkv+/KdtI20FFKtzHwW3Tule65HycX96TqbN3Z9ro6bVt1Z8jJ99sFUcZh+LsnhpVATkjBLOQb1ijGNZAF2TDdObzvpa4eDhb/hd9ut+h7ykMRhDTwshAij2Y08jjPUm8VpgEPUpYGYuUrC6XfMg25e2C3wwiFamvNtjd/PJBYK100MKVeswYzttCQk/7IZLc15Jpx0MjnyjbK3OF1VeBJBsuYpkkccblMIM6ogEgKLhJYhVyyBP32F48r+UqBXTCE232Yqikcp2BB4NGCKQDDSqZbWJCSGbxdNdsD0gArLo1+AtbKWHyNOOfHVv3Ep7MgCJynBExQwGg9HPOp/CMs1pUScFlbVZkRsQPN0VjprjRfxjRc40CyTtt94xDpWnwPasfa0Zg4yat19fB1H/BcmSHByagrwfThxCyWgXcWWteVTl0fFWdEPh23BjSUGDEvWV0jktdNtVFDFCRd+ncaD/4wVgW44feZcBm62WL+OeJnA3wzdeUzPoOXXbhvRt13cOFaH6cyiniWeCA5eJQmmccFo14i4rCgy1RCmpLdUNr8vnNJjUWaypGPFUWHVjSqtqdIYQNT5jjW+/nojLJvEeALv/foAjkaq+z2LSL82GAfIcQl/Z0QefpMiMcVfaXQsxD/EyFmLBNRHK+8KEgoClFSbwUBTqKUIQTxikMWvluIt05xY/RxLw7T9vrf97wf5/04y/Jv7McjIc57ct6TsyD/5Z4sQKgWWV07Chf7L0ln2OLoKPEceqiaHy6fJ2z3C2z6y3iTDgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b03587652bf36e584ce2fcbc6e91bf12</block>
+        <comment>IterNumの値を1にセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned>iternum</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>ccd59d85-d58e-49f2-ac6d-909c39552a84</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:57:55</sys_created_on>
+        <sys_id>b83587652bf36e584ce2fcbc6e91bf12</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>e9cdfdee-df1e-4a4b-8847-9e1cc8e96177</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8F55tQ5YtJfItQBHAQB5A6+ZSBAIfK5soRSoUacc1/O/dlWQlSPoDBXITh7uzs8OBTszF0MTQbtxN2+qtZatfzxOmLWH4fWKW18BWTAfwNtZswvbcRELm+K102xh+fHoHyZ02ysNA1HCP/djLVqcPV+HYQGm4AIOdaxtgi1U4WhHRFU8TAUUqxCKH7HopIa2kkDkUc1EVCdaNnUj+0An7pJQmEDByO69ISTJh8BrAKsBZFTctTFjNreLB+eOIeODq0Zo3YIdESMeo+LXVf5B7mVBdBbiUhP5uPJaDOT0sd05LeGyCdrZHAhdm6JHOxNo+9PrJVqh4NOFiKyKxRT5oSDOJGBRVP3bu8P0y8Fbbbr3h0jjJzXjiIXgtYoCWXiLqzUdveuju03uAgRpnljVvGm23ZePdXndzUHY92xo8zCrjDqiPAjTjknacoZt8dov4tw5+4l7TwvdIM8z7afVLhDW990JwlYlMTdN5fj1d5ot0WhRFPk3EUqUZVEpcZezcmVu+RFqrt2kwpOw9xYJWet2EG5Swh2H38zNltp/eR7qL2L8C8xXtr2j/b9FWIHWLqjYkYX35b9PFEVOj5Xvo4Pxv2ucNO/8Fj5hNhgEGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cc448f612bf36e584ce2fcbc6e91bf62</block>
+        <comment>IterNumが0以外の場合</comment>
+        <connected_to>ccd59d85-d58e-49f2-ac6d-909c39552a84</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>4b1c0140-81e2-4842-bb87-9170b07a70c9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:53:46</sys_created_on>
+        <sys_id>c4448f612bf36e584ce2fcbc6e91bf63</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>2421c4ae-ba9a-4ea4-8bb5-d65b8298cc3b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7468f692bf36e584ce2fcbc6e91bf60</block>
+        <comment>出力変数へ販売日変数と販売個数変数をセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned>date,units</outputs_assigned>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 13:02:44</sys_created_on>
+        <sys_id>e3468f692bf36e584ce2fcbc6e91bf61</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>0a3baefd-5182-4ef1-ad56-38a736a181f1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTYvbMBD9LzrHwZad2M5toSwstF3oZvdSipGlUSIqS15bTjYN+e8dxXayTT9ISw899DhvPt/oDdoT27m6c+3S3rStWhmy+LgnSpAFiVlEw3Se07KM5zDLEg5U8pLPIY9KGc3JhBhWAUYK5gCtDdOdN/d7qe222LBGsVLD1LtP1uGAkUK1tWa7p6sT+Fpp0YCf7tOE1KzBxg4asthfuNyuhkKzEjTWfXCNMitMv5bPmDgQ+paeL41WOxa1jfATRBMCLw6MAGwimW5hQipmMMk2uxPSABP3Rp+BtTIOqxEf/NKqL1g6C8PQR0pAOhx678kshqX1MF9bxeG+dsqaHnF+WYPT6q4y7/vp/bpBsk67cd2IdC3Wg9pP7ccYZpIPa7v9MDa8VeZIcHBqy5k+WczhGsrOQevfoFPLi+X0yNvLhwANFXYsKlbXiBR1Yzfq2AWHrqYrjcb0KAYBXo1Txj1Drwg2vUX8zRF+GrTxDstgsm/3aNRzB3f+obkUMqY8DmZ0NguSOGVBFsV5wMOQ0pDTOOY5ORxXWzx3nlS/pGEdRb9RDGh5o2p3gyNsYGB+mAzXEZXJPJFeTfIHapLZWT6dUa79xXl4/2+dx/cJf+M8riA0Jj4OjC4I/uRA6P8D+ccOJGNRyrNsFlAm0iBJWBrkIsmDmEZAUx5mUQh/fCCoMmX8j9IrbtTpYArgqsWBlx67exUndqgmxV9DW9t89lTP2OEr1bf45q8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bc3587652bf36e584ce2fcbc6e91bf10</block>
+        <comment>販売日と販売個数をフロー変数へセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</flow>
+        <flow_variables_assigned>date_variable,unit_variable</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>ccd59d85-d58e-49f2-ac6d-909c39552a84</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:57:55</sys_created_on>
+        <sys_id>f83587652bf36e584ce2fcbc6e91bf11</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:15</sys_updated_on>
+        <ui_id>44cb61a7-5f8e-4ab5-97cb-28eb88254227</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Xy27bMBD8F54tgZKph3MLUAQI0DZAk+ZSBAJJLW2iFKVIlBPX8L93aclOYsA9tM6hgW/mkNydneV4oTWpe9f0rrurL7tOzy25+PEwIdp6DH+vieUVkAtScgfFkreaCwNkQpbc9B5fr5mIJI0YDfII4oDlLA6EyLNgFmVU0IxnVM5C7aAKO26g8IE2G4xQ6q4xfHX/z4HkQpuyhZF6w1tk7KAlF+uDLbdqoDBcgMF8t67Vdo7XdYkrRacJy9IkFmqaQpIzCbGSQqYwi4TiKZ7bXTxU4ohAPhnC3S5N3ZaeE50QeHZgS8C0ipsOJqTiFm/X7WqPtMDLG2tegIW2DqMRf/i5078wdE4p9ScVYIESht39shjlHWC5qLWEm8bp2g6I29IcNmvTV/brUIZvDCjeG7drDCJ9h/Gg8aw9jZGTul3UT992Ca+03RY4bppacrNfcYcyiN5B57vS67sDcQbk82FrwECFGYuKNw0iRdPWS73NgqSrcG5wESpTPyE7/3hDLn2FIarJwyvEP23h+7ErXzAMXvbpvlv92MO1b32SqTgWeRqAEhAwluaBkJwFqUyikk0zBVlGNltpi8feFzWINMpRDIrigU62unGXSGEJY+Wbyd5AvdXuJAZCDtZptzqJid4EO4WRpuxPRhLZKyMdKnJEqLOR/hMj5TyXcZLMgpimDI2kWDADii9RqQhoMhOQR39tpAfvmCH7MJe2r+343+95Pp3n08ew1XvPpwMjnefUeU59bEO995wqQeoOWd15Cte7Lym/scKno+Vr6Kluf/p6XrDNbwLz0CCTDQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT IN17a20be92bb36e584ce2fcbc6e91bf90,343547652bf36e584ce2fcbc6e91bfb7,f03547652bf36e584ce2fcbc6e91bfa6"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=3bad5b5d-2168-4632-9996-0b4d25efdb75</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>iternum</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>IterNum</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:46:53</sys_created_on>
+        <sys_id>17a20be92bb36e584ce2fcbc6e91bf90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:46:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8a8c2559-2064-44f4-9e00-8ff1e059be81</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>unit_variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>unit_variable</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:57:54</sys_created_on>
+        <sys_id>343547652bf36e584ce2fcbc6e91bfb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:57:54</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=57f22b86-efbe-4468-bca4-6c51d437fe77</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>date_variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>date_variable</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</model>
+        <model_id>f53936a12b336e584ce2fcbc6e91bf06</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:57:54</sys_created_on>
+        <sys_id>f03547652bf36e584ce2fcbc6e91bfa6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:57:54</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>productid</element>
+        <help/>
+        <hint/>
+        <label>productId</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_input_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:23</sys_created_on>
+        <sys_id>7a12c3692bb36e584ce2fcbc6e91bfce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:44:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>storenum</element>
+        <help/>
+        <hint/>
+        <label>storeNum</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_input_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:23</sys_created_on>
+        <sys_id>a212c3692bb36e584ce2fcbc6e91bfcb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:44:23</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>units</element>
+        <help/>
+        <hint/>
+        <label>Units</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_output_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 13:02:43</sys_created_on>
+        <sys_id>1f464f692bf36e584ce2fcbc6e91bffb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 13:02:43</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>date</element>
+        <help/>
+        <hint/>
+        <label>date</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_output_f53936a12b336e584ce2fcbc6e91bf06</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 12:44:24</sys_created_on>
+        <sys_id>721207692bb36e584ce2fcbc6e91bf1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 12:44:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>日毎の製品販売個数を取得</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>get_daily_sales_unit</internal_name>
+        <label_cache>[{"name":"flow_variable.unit_variable","label":"フロー変数➛unit_variable","reference":"","reference_display":"","type":"string","base_type":"string","usedInstances":{"31d4ddf3-4265-4a27-935d-6253a4467672":["unit_variable-1"],"0a3baefd-5182-4ef1-ad56-38a736a181f1":["units-1"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"8a8c2559-2064-44f4-9e00-8ff1e059be81"}},{"name":"4b1c0140-81e2-4842-bb87-9170b07a70c9.item.sale_quantity","label":"3 - For Each➛Sales History Record➛販売数量","reference":"","reference_display":"販売数量","type":"integer","base_type":"integer","parent_table_name":"x_snc_shortage_mgt_sales_history","column_name":"sale_quantity","usedInstances":{"24cc07e3-bd59-4fd3-a16f-7650156bc977":["units-1"],"44cb61a7-5f8e-4ab5-97cb-28eb88254227":["unit_variable-1"],"31d4ddf3-4265-4a27-935d-6253a4467672":["unit_variable-1"]}},{"name":"flow_variable.iternum","label":"フロー変数➛IterNum","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"ccd59d85-d58e-49f2-ac6d-909c39552a84":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"3bad5b5d-2168-4632-9996-0b4d25efdb75"}},{"name":"subflow.storenum","label":"入力➛storeNum","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"5fc237d3-e08d-47b6-8f59-2e1d731d9183":["conditions"],"2d718593-8446-4cb6-97c1-92c0aa29999c":["iternum-0"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d825d41e-68e7-4831-a253-1ea7afff9651","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.productid","label":"入力➛productId","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"5fc237d3-e08d-47b6-8f59-2e1d731d9183":["conditions"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"dbe24700-0954-4c13-9ff9-efbdabd28943","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"5fc237d3-e08d-47b6-8f59-2e1d731d9183.Records","label":"1 - 複数のレコードの検索➛Sales History Records","reference":"x_snc_shortage_mgt_sales_history","reference_display":"Sales History","type":"records","base_type":"records","usedInstances":{"4b1c0140-81e2-4842-bb87-9170b07a70c9":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"5fc237d3-e08d-47b6-8f59-2e1d731d9183.Count","label":"1 - 複数のレコードの検索➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"f8da86b4-8593-4089-a42b-bed673faa563":["daycount-0"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"4b1c0140-81e2-4842-bb87-9170b07a70c9.item.sale_date","label":"3 - For Each➛Sales History Record➛販売日","reference":"","reference_display":"販売日","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_shortage_mgt_sales_history","column_name":"sale_date","usedInstances":{"f83ca69f-0dc6-4583-bb83-c8a5a208051f":["condition"],"24cc07e3-bd59-4fd3-a16f-7650156bc977":["date-0"],"44cb61a7-5f8e-4ab5-97cb-28eb88254227":["date_variable-0"],"31d4ddf3-4265-4a27-935d-6253a4467672":["date_variable-0"]}},{"name":"flow_variable.date_variable","label":"フロー変数➛date_variable","reference":"","reference_display":"","type":"string","base_type":"string","usedInstances":{"31d4ddf3-4265-4a27-935d-6253a4467672":["date_variable-0"],"0a3baefd-5182-4ef1-ad56-38a736a181f1":["date-0"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"57f22b86-efbe-4468-bca4-6c51d437fe77"}}]</label_cache>
+        <master>true</master>
+        <name>Get Daily Sales Unit </name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c63617e52bf76e584ce2fcbc6e91bf78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:16</sys_updated_on>
+        <type>subflow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_translated_text action="INSERT_OR_UPDATE">
+        <documentkey>c63617e52bf76e584ce2fcbc6e91bf78</documentkey>
+        <fieldname>annotation</fieldname>
+        <language>ja</language>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:16</sys_created_on>
+        <sys_id>823617e52bf76e584ce2fcbc6e91bf79</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:16</sys_updated_on>
+        <tablename>sys_hub_flow_snapshot</tablename>
+        <value/>
+    </sys_translated_text>
+    <sys_variable_value action="delete_multiple" query="document_key=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_c63617e52bf76e584ce2fcbc6e91bf78^id=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=c63617e52bf76e584ce2fcbc6e91bf78^sys_idNOT INca3617e52bf76e584ce2fcbc6e91bf86"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>c63617e52bf76e584ce2fcbc6e91bf78</id>
+        <name>Get Daily Sales Unit </name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:16</sys_created_on>
+        <sys_id>ca3617e52bf76e584ce2fcbc6e91bf86</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:16</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ca3617e52bf76e584ce2fcbc6e91bf86"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=c63617e52bf76e584ce2fcbc6e91bf78^sys_idNOT IN423617e52bf76e584ce2fcbc6e91bf88,963617e52bf76e584ce2fcbc6e91bfba"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d825d41e-68e7-4831-a253-1ea7afff9651</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>storenum</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>storeNum</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:16</sys_created_on>
+        <sys_id>423617e52bf76e584ce2fcbc6e91bf88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=423617e52bf76e584ce2fcbc6e91bf88"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=dbe24700-0954-4c13-9ff9-efbdabd28943</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>productid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>productId</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:17</sys_created_on>
+        <sys_id>963617e52bf76e584ce2fcbc6e91bfba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=963617e52bf76e584ce2fcbc6e91bfba"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=c63617e52bf76e584ce2fcbc6e91bf78^sys_idNOT IN123617e52bf76e584ce2fcbc6e91bffe,1e3617e52bf76e584ce2fcbc6e91bff5"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8a17c885-2ad7-44a7-9d49-321e27c0810e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>units</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Units</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:17</sys_created_on>
+        <sys_id>123617e52bf76e584ce2fcbc6e91bffe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=123617e52bf76e584ce2fcbc6e91bffe"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=cfdf32c3-5255-437a-8139-c00220c233c9</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>date</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:17</sys_created_on>
+        <sys_id>1e3617e52bf76e584ce2fcbc6e91bff5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1e3617e52bf76e584ce2fcbc6e91bff5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c63617e52bf76e584ce2fcbc6e91bf78^sys_idNOT IN763657e52bf76e584ce2fcbc6e91bf3d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_id>763657e52bf76e584ce2fcbc6e91bf3d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>5fc237d3-e08d-47b6-8f59-2e1d731d9183</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXW2sTQRT+K2WfQ9g0vdk3aSkKXsBKX2odZncmyeBkdp2Z7S0ENIGi+OKL+qKiIPggiC/6ouKPWa34LzyzM5usudREUmjxcc9lzncu35zZ7ZbHiLfqrdQWfB9XFleWfb9a9f2lpWqIK0FQXQoDP1gIvJIncJOCpcYBp/C5i3livveREiFSjUhqXKeoWddIYU4VajClI3kApoSpmOODLeexadRzl3rqsME4kVR4q9s7JS/GEgJpKr3V1oBqUqQcB5SDado9Srtf0u7TtPtuOAF9EPc+UaazsivO+6ZRzF2zikgSg8gveXRfU0EoQKlhrmjJa2JBcJZKLpEUk+uC9wUNJjSc6BnjfcUOIe6Kb+xqFJILqdX1PpErmBXX1rHGm1omoU6kMw0bEQupsmUhtIYTrteKMmtwPdYsEtbFpm29I540xTVbDq93QN4fkCQKQNDYJGqQuzRqm41o70aOcoOJrCZOyaMQ894X1lqyINEGT8ujnDbhINTEccxEHcUy2mWZM2BpluscPso1Hu1BUMXqooxDA7wMdcXlDZCvZ+ItLJnJ4iocA84AiHEYFGRbqKJEZqXcRSFPVKaQWCh7ltcueepArXGsVD9zKDm6mxjctg4uY2SLZlxCyWJ9EY7YpS65dmkiziz6/ZELI0GYQaEKxDHjTxEjZZE0AypvJXAKabVUEphKlDM1qNrt21AuAt0fb+sMGGm3h+l2anFmydusWjlvj1+8/v7505jyOdoOyXLarhUVjraVmdEWcjhPxIXgZ4+30zPRluAvdAyXTxywxf48KdhVyNaywMdh5kw94xNA6O2mztdsNz349epoHDI36jVGORm1oTaMYmBDzf+fG+pMDjoAIsh2jwnORPbcAKCnxQD/5Cv2wsCcZeNV2EdGhlU4zAM8l95/lHYezh1OzYgJIA0xIu18Sztv0u6z0XjzBZDNz+DlnwsdG6ozY0N1fjZsaPXy/aOqI5qQPzlNe3Ofw9wHD/rAXBacKu1RrJs6duVfYs+3h9ldnYrexUm0mvUTBnLGb9UxlC2d5h3RAFcXD1mCoz1G6lT3o+dWJNJ7mN8ZpXdTiPKGZemdwrt34UROL1X6tAX2IEkVNLD48K3AG2r4kqmUrHi6+2UCLHk5fn58fPzyeXr//fHzez/evD1+8mEcUHfDwCVA61mLilfM5Z7UzfvCDB+XZ3bj5j0bSce8defir3F2fNj5DUSXNyg9EQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=763657e52bf76e584ce2fcbc6e91bf3d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c63617e52bf76e584ce2fcbc6e91bf78^sys_idNOT IN263657e52bf76e584ce2fcbc6e91bf38,323657e52bf76e584ce2fcbc6e91bf3a,3e3657e52bf76e584ce2fcbc6e91bf3b,aa3657e52bf76e584ce2fcbc6e91bf35,b23657e52bf76e584ce2fcbc6e91bf39,be3657e52bf76e584ce2fcbc6e91bf3a,e63657e52bf76e584ce2fcbc6e91bf34,ee3657e52bf76e584ce2fcbc6e91bf36"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bc3587652bf36e584ce2fcbc6e91bf10</block>
+        <comment>販売日と販売個数をフロー変数へセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned>date_variable,unit_variable</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>ccd59d85-d58e-49f2-ac6d-909c39552a84</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_id>263657e52bf76e584ce2fcbc6e91bf38</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>44cb61a7-5f8e-4ab5-97cb-28eb88254227</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XXWvbMBT9L3qOje34K30rLYXCtsLa9WUUI8lXjZgsu5aUNgv577uKnfRrHYyVwZjfrCPp6pxzdRDekNbZzllz1R4bI281Ofp6MyNSewy/N0TW5IiQGdG0AfyqqYVqRXtJmQKEV1Q5j282KYt5FKdRUMaQBGmZJgFjZREs4iJiUUGLiC9CaaEJDVVQ+ULbLVaopekUXV//cSG+lKruYZTQ0R4ZW+jJ0ebF1E6SiOZZWuRZwsQ8h6xMOSSCM57DImaC5lhQUQbqJ5rfsMKuOw8b20t9O44/jCUu92Db155SNCPwYEHXgFwEVQZmpKEaS7b9+oD0QOsLrR6BpdR2aEdDH4z8jueVURT5lQJQH4dh9jCsRncHWJxSS5GK49b141K+bCUHMzhTg6BO2ZOn2LDgorOy1cMWuxM87G6Va/SnwRByKLBvJiLOIAnovFTPfRQiLpft/ec9yzOpd66Mk6rlVB1G1KJ3zFnPZ0OcvHph84C8MhoUNHhi1dCuQ6Tq+nYld6cg6Sa8VTgIhWrvkZ2/+CHlXmGILaDhGeKnO/h67O9HLIOb/XFftLxzcO4vUVaIJGFlHoBgEKRpXgaM0zTIeRbX6bwQUBRkOyNmbU4UNebRKOxQdee8zMG20aBq8Nhv4b3s7DGSWsHoxXb2Ko5OS/sucUQu2kq7fpdIPiv2e7Gcp7+KJSuexPKl9jcsmWL538WypCVPsmwRJFGeYixFGiwgwtsrRAxRtmBQxu8Yyxufu4HP9GZOb+YUzunNnN7MKZb/Viz//ptZA5cGeV55Uuf7P04/scZrKflT6L7tv3mFj9j2BzlETfe7DgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cc448f612bf36e584ce2fcbc6e91bf62</block>
+        <comment>IterNumが0以外の場合</comment>
+        <connected_to>ccd59d85-d58e-49f2-ac6d-909c39552a84</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>4b1c0140-81e2-4842-bb87-9170b07a70c9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_id>323657e52bf76e584ce2fcbc6e91bf3a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>2421c4ae-ba9a-4ea4-8bb5-d65b8298cc3b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7468f692bf36e584ce2fcbc6e91bf60</block>
+        <comment>出力変数へ販売日変数と販売個数変数をセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned>date,units</outputs_assigned>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_id>3e3657e52bf76e584ce2fcbc6e91bf3b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>0a3baefd-5182-4ef1-ad56-38a736a181f1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9LzrHgb+SOLkVLQoU6FZgTXsZhoCWqEaoLLuWlDYL8t9HxU7SNcPQYjsNu5lPpPjeEwlvWO1d452d12fWqgfDZl83TAk2YxkkaTwZT9OyzMY4KnKOqeQlH+M0KWUyZgNmoELKFOCQohVoH8LNRur6ebGCVkGpcRiOD9F2S5lC2UbD+v7dBXyptGgxsPs2YA201Nhhy2bE1dCHAX2tzCPddZL8Xi0aStRHMT9Lc+smRNa1yjz08XVfcLsH61YESsmA4YtDI5A6S9AWB6wCQzfV7fqAtAjixugjsCQhHf8KXqz6Tv2KOI5DpkRSw7E7PYSL3sUOlhfggKh47nyLeyNqxdF2PgiU4LU7f411CTeNU7XpSlywvK+uta/M584Hdrhg/2iEeEsksAlSA/deiLxd1s9f9iwvldm50h/qmoM+RODIu9K7wGfDvJq/sblDToxGjRV1XFTQNIQsmrZeqV0XIl0NHzQFw91ICQwzPQQeFIa5guEl4Rc7+L6fsE90DRWHdndGPXm8CiPDpZBZyrNolI5GUZ5NICqSbBrxOE7TmKdZxqdsO2B2bc81WHs0il5o8eSDzM623qBF53Eo4a1q3BmRWmHvxXbQb11S5uNchkmVv5hUWRxH0xvl7G/WLpx/aO1OC/507d4hZr92d72aN+I+snjp/8X7FxavgGTCi2IUpSAmUZ7DJJqKfBplaYLphMdFEuNfXLwwqyb8AbuX2c//4fG4siRhHrCrV3liTZOq+GvouW4fg/gjtv0BwJFRiV8HAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0b1207692bb36e584ce2fcbc6e91bf2d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>aa3657e52bf76e584ce2fcbc6e91bf35</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:18</sys_updated_on>
+        <ui_id>4b1c0140-81e2-4842-bb87-9170b07a70c9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51Ty27bMBD8F55tQY/Er1uQIECBtgGcIJciEFbkyiZKkSpJ2VEFXxKg31EU/TP/SJeWrAQ59iTtcHd2ZkR1zDS+brx7MFfOyY1mq29PEyZ1wOi9YxoqZCsmPVaOTdgOVBPqrrsseZrNRTbFeCGmF/NiNl2Ul8tpiomYZ4lYJossWiM3VrjDgUaFdLWC9vH/GfhWKmFxEFmDJW0eLVt1H46koAXJUpTLJF7yLJ1laRyni4ukmGVFkooMUMyIUEGBilqPL3+OL3+Pr7+Or78J/uDZt3Uoba9kAD4Po+sRpUfQksYThs8etUBSUYJyOGEVaAHe2JatvG0IsAjiTqt27NhK7YmOhd5nJ3/SxiSOQ2OJ5ItjfziW+RBnD5c34OGeqLlv7NDKt0ZydH0iAktolL9+j/UNd7WXRvcjHgp1njaqqfTXPgk2Epy/HiGNIxFYB6NB+uCjvN+a/fqs8lbqUyjDoTIc1FiB91YWjQ96OoYKKyLKK6hrqTd5bc1OnoZJSxVtFBVRqcyeloabGgEPwiPKFaJbwm9O8CNYGVx8IRoaPkyYa921AufevFCI+Y8mKOmdDR7yPoYwwq2s/RUt2OEg9/AULn/PPWbKpSMJDwH7dP5lwkFLN0jy99De2O9B/Bt2+Ae8I2sBfAMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b03587652bf36e584ce2fcbc6e91bf12</block>
+        <comment>IterNumの値を1にセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned>iternum</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>ccd59d85-d58e-49f2-ac6d-909c39552a84</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_id>b23657e52bf76e584ce2fcbc6e91bf39</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>e9cdfdee-df1e-4a4b-8847-9e1cc8e96177</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2V224bIRCG34Vr2/I5Wd9FiSJZahOpcXNTRdYAszYqCxsOdlzL795hWR+U5BF8Bx/MzD8/IPbMxlDH4Bf2znu1Mmz2563DlEmMxnumJJsx1mEGKqSRCuhMrAhsQMdEBjSWytcadq8XSKyVlg7bhDU4iqdYNtt/WmoKDG5g2OdYDDkfTXFyOxY4LAUXUywGvCz6lFADR01b55TlqVHwRVLY1Q0wAVdUKoMfx7gTtU4mIf0Ow4+ARiIpKEF77LAKjIRg3e5EHIJ8NvoM1pQ+W1LBh1f/qOK4n/aVSD0JzGun6bL1JuPyAQK8BBdFiK7dKtZWCfTZDYklRB3uL1ne8FwHZU0OCcD1MdrqWJmnbAU7JTgeBZHoSQTWqdGkvG2jfFnb7a+jykdlGk/aRW0F6NMMQnCKx5D07FlUi882Z/TVaNRYUc1lBXWtzGpZO7tRTR2SXfVWmia9Utst6UuXrwci9dijI4DeI/GHBr+CU6nhn5SmrffbqPeI83R1RhzkhE9kdziY3nbH09GwWxTFtNvnYzmcYCn5zYQdOszv/L0G789W0Rkt32NqNBvXWrTMLqcQ4VQd7kjUBls3Dm/p5mc91wdyfSDXB/LNA5EolCediyRqfvxL0sKOrqQSl2hr3d/U4Zkd/gMgFnPTlQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7c3587652bf36e584ce2fcbc6e91bf14</block>
+        <comment>フロー変数に販売日と販売個数をセット</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned>date_variable,unit_variable</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>2421c4ae-ba9a-4ea4-8bb5-d65b8298cc3b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_id>be3657e52bf76e584ce2fcbc6e91bf3a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>31d4ddf3-4265-4a27-935d-6253a4467672</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XXWvcMBD8L3o+G9vnr8tbSAgE2gaaNC8lGEle5URl2bHkS67m/ntXZ98luTQlLSkU6jdrVtqdHWlY3JO6s01nzVV9bIy81eTo682MSO0w/O6JLMkRITOiaQX4VVILxYq2kjIFCK+o6hze90LV9/uI/2zfZjPr+5iFPAjjwMtDiLw4jyOPsTzzFmEWsCCjWcAXvrRQ+YYqKFyCzQYrlNI0iq6v/3ohvpSqbGGUoKEtdmyhJUf9QWgriQjmSZylScTEPIUkjzlEgjOewiJkgqaYUFEG6ieavSKlXTcONraV+nZcfxhTXO7Aui0dpWBG4MGCLgG5CKoMzEhFNaas2/UeaYGWF1o9Akup7XCdFX0w8jvWy4MgcDsFYH8chuh+WYzqD7A4pZYilY7brh238mUtOZhBmRIE7ZQ9eYoNGy4aK2s9HLHbhofTteoq/WkQhOwT7C4bkc4gCWhcq4772Ii4XNb3n3csz6TeqjIGVc2p2q+oRe1YZx2fnnTy6kDmAXkhNCiosGJR0aZBpGjaeiW3VZB05d8qXPjbp1iCM45PuevQvUfqnyF+uoWvx/v9iGnwsCv3Rcu7Ds7dI0oyEUUsTz0QDLw4TnOPcRp7KU/CMp5nArKMbGbErM2JosY8CoU3VNx1rs1BtlGgYtDYHeGtbOwxklrBqAWa49DOnZb2LXZ+tu9PXIZctZV2/RZLv2+x37P1PP6VrVn2xNaH2r0i6WTr/87WOc15lCQLLwrSGG0tYm8BAb5eIUIIkgWDPHxHW9843w58ppk9zezJ3NPMnmb2NLMnW//bM7sELg3yvHKkznd/3C6wxmcp+VPovm6/uQ4fsc0PGY5PeLsPAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5ba20be92bb36e584ce2fcbc6e91bf97</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned>iternum</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>e63657e52bf76e584ce2fcbc6e91bf34</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:18</sys_updated_on>
+        <ui_id>2d718593-8446-4cb6-97c1-92c0aa29999c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2V224bIRCG34Vr2/I5Wd9FiSJZahOpcXNTRdYAszYqCxsOdlzL795hWR+U5BF8Bx/MzD8/IPbMxlDH4Bf2znu1Mmz2563DlEmMxnumJJsx1mEGKqSRCuhMrAhsQMdE+jSWytcadq8XSKyVlg7bhDU4iqdYNtt/WmoKDG5g2OdYDDkfTXFyOxY4LAUXUywGvCxSQg0cNW2dU5anRsEXSWFXN8AEXFGpDH4c407UOpmE9DsMPwIaiaSgBO2xwyowEoJ1uxNxCPLZ6DNYU/psSQUfXv2jiuN+2lci9SQwr52my9abjMsHCPASXBQhunarWFsl0Gc3JJYQdbi/ZHnDcx2UNTkkANfHaKtjZZ6yFeyU4HgURKInEVinRpPyto3yZW23v44qH5VpPGkXtRWgTzMIwSkeQ9KzZ1EtPtuc0VejUWNFNZcV1LUyq2Xt7EY1dUh21VtpmvRKbbekL12+HojUY4+OAHqPxB8a/ApOpYZ/Upq23m+j3iPO09UZcZATPpHd4WB62x1PR8NuURTTbp+P5XCCpeQ3E3boML/z9xq8P1tFZ7R8j6nRbFxr0TK7nEKEU3W4I1EbbN04vKWbn/VcH8j1gVwfyDcPRKJQnnQukqj58S9JCzu6kkpcoq11f1OHZ3b4D9NpAGaVBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1ba20be92bb36e584ce2fcbc6e91bfe7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>4b1c0140-81e2-4842-bb87-9170b07a70c9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>ee3657e52bf76e584ce2fcbc6e91bf36</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+        <ui_id>ccd59d85-d58e-49f2-ac6d-909c39552a84</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27TQBT9l1lblu00Ec2ualUJCVqJVt1AZV2Px8mI8YyZR9JgZVF1w4IFWxaVYImQWCE2fE4o38Ed23mIFGgFS3aZc1/nXN+j1EQ5WzlrTtWeMXwkyfDpeUC49Bj+romEkpEhoUrm3HIl0wYIyASE8wFumT5y5eLydbS4/HTz7vPNm1cYzrmpBMzOfp9Fx1zkmnVTK9DYGzPJsP4pxHNsUkRQxLs0pr1k0EuiKHmwE2eDXhYneQ8Y9LChgIwJTP1+/f7b1y84anH1YXH1dnH1EYO/kmJnlceN1VyOuvejrtHJElQ698TiKCDswjKZM6RUgDAsICXIHKzSsxWiGeTHUqyBMZcW2xGffGH4SxyY9Ps+sWCokrI2uHqm3QJbuDgAC0jFUet0l0rHilNm2v3krAAn7P4m1iYcV15qW2IhE8tqJVwpj9qNkFWD5fdCxBkkwSqv1FPvdBQnYzV9smR5yGWzlS4oFAWxeoHF3WXOej41YYKV2Cgtoapwo2ml1YQ3xcilDEcCH2Eh1BSH+kMMgXriIS4WwkPEDxr4DDT3Kh5jGyxuaWZgOE2bo8V2uCZG5gExM7MvwJi1SNxu+sJ5iq3kTlza7seXUM0ru4eTJ6zTMQ+2PbBx/nXdcJ50tEJ/6NKV8/kzF0W9PNq2wh0q7meLXegX/Tjq326LncGWLW6xwj1dkPzBBf4T3NEEURT9d8Ffu4CbtL3dTlsz/B+a4NxffDtztWvKDVI79djD5f+FD8zwuDjdhKZKP/ei1tj8B4+9QD15BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=c63617e52bf76e584ce2fcbc6e91bf78^sys_idNOT IN223657e52bf76e584ce2fcbc6e91bf1a,663657e52bf76e584ce2fcbc6e91bf2e,ee3657e52bf76e584ce2fcbc6e91bf2a"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=3bad5b5d-2168-4632-9996-0b4d25efdb75</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>iternum</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>IterNum</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>223657e52bf76e584ce2fcbc6e91bf1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=57f22b86-efbe-4468-bca4-6c51d437fe77</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>date_variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>date_variable</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>663657e52bf76e584ce2fcbc6e91bf2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8a8c2559-2064-44f4-9e00-8ff1e059be81</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>unit_variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>unit_variable</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Get Daily Sales Unit ">c63617e52bf76e584ce2fcbc6e91bf78</model>
+        <model_id>c63617e52bf76e584ce2fcbc6e91bf78</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>ee3657e52bf76e584ce2fcbc6e91bf2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>productid</element>
+        <help/>
+        <hint/>
+        <label>productId</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_input_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:17</sys_created_on>
+        <sys_id>163617e52bf76e584ce2fcbc6e91bfbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>storenum</element>
+        <help/>
+        <hint/>
+        <label>storeNum</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_input_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:17</sys_created_on>
+        <sys_id>1e3617e52bf76e584ce2fcbc6e91bfb7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>units</element>
+        <help/>
+        <hint/>
+        <label>Units</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_output_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:18</sys_created_on>
+        <sys_id>663657e52bf76e584ce2fcbc6e91bf0f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>date</element>
+        <help/>
+        <hint/>
+        <label>date</label>
+        <language>ja</language>
+        <name>var__m_sys_hub_flow_output_c63617e52bf76e584ce2fcbc6e91bf78</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:17</sys_created_on>
+        <sys_id>963617e52bf76e584ce2fcbc6e91bffb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_c63617e52bf76e584ce2fcbc6e91bf78"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>f53936a12b336e584ce2fcbc6e91bf06</sys_id>
+        <latest_snapshot>c63617e52bf76e584ce2fcbc6e91bf78</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch6-07-17-2025_07-27-2025_1301.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=f53936a12b336e584ce2fcbc6e91bf06"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f53936a12b336e584ce2fcbc6e91bf06^sys_idNOT INfa3657e52bf76e584ce2fcbc6e91bf5a"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_subflow_plan","id":"fa3657e52bf76e584ce2fcbc6e91bf5a","name":"plan","plan_signature":null}}</plan>
+        <plan_id display_value="Get Daily Sales Unit ">f53936a12b336e584ce2fcbc6e91bf06</plan_id>
+        <snapshot>0f8d1b252b7b6e584ce2fcbc6e91bf09</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:12:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fa3657e52bf76e584ce2fcbc6e91bf5a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:12:19</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>

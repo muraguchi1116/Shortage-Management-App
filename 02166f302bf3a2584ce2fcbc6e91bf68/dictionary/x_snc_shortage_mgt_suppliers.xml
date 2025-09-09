@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6be837b42b7ba2584ce2fcbc6e91bf6e" label="Suppliers" max_length="40" name="x_snc_shortage_mgt_suppliers" text_index="true" type="collection">
+        <element label="最小発注数量" max_length="40" name="min_order_quantity" type="integer"/>
+        <element label="納品までの日数" max_length="40" name="lead_time_days" type="integer"/>
+        <element label="仕入れ先名" max_length="40" name="supplier_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+    </element>
+</database>

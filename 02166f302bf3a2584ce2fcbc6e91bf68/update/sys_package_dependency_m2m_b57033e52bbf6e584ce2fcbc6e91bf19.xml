@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">f5a2c65a93112210186eb3a8e7373c4b</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 16:06:56</sys_created_on>
+        <sys_id>b57033e52bbf6e584ce2fcbc6e91bf19</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 16:06:56</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

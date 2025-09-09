@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_ltm_category_mapping">
+    <sn_aia_ltm_category_mapping action="DELETE">
+        <category display_value="Projects">6b49e262431312107c4d14020ab8f2a9</category>
+        <entity_id>af0171e92bbfea584ce2fcbc6e91bfdd</entity_id>
+        <entity_table>sn_aia_agent</entity_table>
+        <sys_class_name>sn_aia_ltm_category_mapping</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 01:26:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>9da0f5b92bfbee584ce2fcbc6e91bf84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_aia_ltm_category_mapping_9da0f5b92bfbee584ce2fcbc6e91bf84</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 01:26:58</sys_updated_on>
+    </sn_aia_ltm_category_mapping>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</application>
+        <file_path/>
+        <instance_id>d43d719e3b112e5016e44a8aa4e45a2b</instance_id>
+        <instance_name>yokouragu02</instance_name>
+        <name>sn_aia_ltm_category_mapping_9da0f5b92bfbee584ce2fcbc6e91bf84</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_ltm_category_mapping"><sn_aia_ltm_category_mapping action="INSERT_OR_UPDATE"><category display_value="Projects">6b49e262431312107c4d14020ab8f2a9</category><entity_id>af0171e92bbfea584ce2fcbc6e91bfdd</entity_id><entity_table>sn_aia_agent</entity_table><sys_class_name>sn_aia_ltm_category_mapping</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-06 01:26:58</sys_created_on><sys_domain>global</sys_domain><sys_id>9da0f5b92bfbee584ce2fcbc6e91bf84</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package><sys_policy/><sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope><sys_update_name>sn_aia_ltm_category_mapping_9da0f5b92bfbee584ce2fcbc6e91bf84</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-06 01:26:58</sys_updated_on></sn_aia_ltm_category_mapping></record_update>]]></payload>
+        <payload_hash>-10912678</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>0216af382b37a2584ce2fcbc6e91bf52</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 01:26:58</sys_created_on>
+        <sys_id>11a0f5b92bfbee584ce2fcbc6e91bf87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991ca23c5f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 01:26:58</sys_updated_on>
+        <type>AI Agent Category Mappings</type>
+        <update_guid>d1a0f5b9a7fbee58ce8f8bcfab2c7086</update_guid>
+        <update_guid_history>d1a0f5b9a7fbee58ce8f8bcfab2c7086:-10912678</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">c46156b12bf322984ce2fcbc6e91bf82</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-06 03:49:58</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_ltm_category_mapping">sn_aia_ltm_category_mapping</sys_db_object>
+        <sys_id>5adb2d644f424ee09d361e8bfdb957a4</sys_id>
+        <sys_metadata>9da0f5b92bfbee584ce2fcbc6e91bf84</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_scope_delete display_value="">6399a72f57374c8882f5a8d18b8bbfa9</sys_scope_delete>
+        <sys_update_name>sn_aia_ltm_category_mapping_9da0f5b92bfbee584ce2fcbc6e91bf84</sys_update_name>
+        <sys_update_version display_value="sn_aia_ltm_category_mapping_9da0f5b92bfbee584ce2fcbc6e91bf84">11a0f5b92bfbee584ce2fcbc6e91bf87</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-06 03:49:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

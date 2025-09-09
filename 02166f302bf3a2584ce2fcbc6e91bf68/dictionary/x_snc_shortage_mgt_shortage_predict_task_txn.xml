@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1970ffa52bbf6e584ce2fcbc6e91bf64" extends="task" label="Shortage Predict Task Txn" max_length="40" name="x_snc_shortage_mgt_shortage_predict_task_txn" type="collection"/>
+</database>

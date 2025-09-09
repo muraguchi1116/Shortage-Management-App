@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_shortage_mgt._user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 08:15:12</sys_created_on>
+        <sys_id>10513fb42bf7a2584ce2fcbc6e91bf9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_shortage_mgt._user</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sys_user_role_10513fb42bf7a2584ce2fcbc6e91bf9e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 08:15:12</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</application>
+        <file_path/>
+        <instance_id>d43d719e3b112e5016e44a8aa4e45a2b</instance_id>
+        <instance_name>yokouragu02</instance_name>
+        <name>sys_user_role_10513fb42bf7a2584ce2fcbc6e91bf9e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description/><elevated_privilege>false</elevated_privilege><encryption_context/><grantable>true</grantable><includes_roles/><name>x_snc_shortage_mgt._user</name><scoped_admin>false</scoped_admin><suffix>_user</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-03 08:15:12</sys_created_on><sys_id>10513fb42bf7a2584ce2fcbc6e91bf9e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_shortage_mgt._user</sys_name><sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package><sys_policy/><sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope><sys_update_name>sys_user_role_10513fb42bf7a2584ce2fcbc6e91bf9e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-03 08:15:12</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>566484538</payload_hash>
+        <record_name>x_snc_shortage_mgt._user</record_name>
+        <reverted_from/>
+        <source>0216af382b37a2584ce2fcbc6e91bf52</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 08:15:13</sys_created_on>
+        <sys_id>1c5177f42bf7a2584ce2fcbc6e91bf63</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1990ea4eb7d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 08:15:13</sys_updated_on>
+        <type>Role</type>
+        <update_guid>d0513fb49ef7a258d0d86faed3a4dca4</update_guid>
+        <update_guid_history>d0513fb49ef7a258d0d86faed3a4dca4:566484538</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_shortage_mgt._user">1bd677bc2b3ba2584ce2fcbc6e91bf87</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 08:39:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>133ffadb63734098847f05ff15540590</sys_id>
+        <sys_metadata>10513fb42bf7a2584ce2fcbc6e91bf9e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_shortage_mgt._user</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_scope_delete display_value="">6399a72f57374c8882f5a8d18b8bbfa9</sys_scope_delete>
+        <sys_update_name>sys_user_role_10513fb42bf7a2584ce2fcbc6e91bf9e</sys_update_name>
+        <sys_update_version display_value="sys_user_role_10513fb42bf7a2584ce2fcbc6e91bf9e">1c5177f42bf7a2584ce2fcbc6e91bf63</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 08:39:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

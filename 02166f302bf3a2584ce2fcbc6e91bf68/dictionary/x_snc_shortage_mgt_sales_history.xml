@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3a3773302b7ba2584ce2fcbc6e91bfc7" label="Sales History" max_length="40" name="x_snc_shortage_mgt_sales_history" text_index="true" type="collection">
+        <element label="販売数量" max_length="255" name="sale_quantity" type="integer"/>
+        <element label="販売日" max_length="40" name="sale_date" type="glide_date"/>
+        <element label="店舗Id" max_length="32" name="store_id" reference="x_snc_shortage_mgt_stores" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="製品Id" max_length="32" name="product_id" reference="x_snc_shortage_mgt_product_master" type="reference"/>
+        <index name="index">
+            <element name="product_id"/>
+        </index>
+        <index name="index2">
+            <element name="store_id"/>
+        </index>
+    </element>
+</database>

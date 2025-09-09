@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="dba8b7742b7ba2584ce2fcbc6e91bf09" label="Promotions" max_length="40" name="x_snc_shortage_mgt_promotions" text_index="true" type="collection">
+        <element choice="1" label="プロモーションタイプ" max_length="40" name="promotion_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="割引キャンペーン" sequence="0" value="discount"/>
+                <element inactive_on_update="false" label="SNSキャンペーン" sequence="1" value="sns"/>
+            </choice>
+        </element>
+        <element label="製品Id" max_length="32" name="product_id" reference="x_snc_shortage_mgt_product_master" type="reference"/>
+        <element label="終了日" max_length="40" name="end_date" type="glide_date"/>
+        <element label="開始日" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="product_id"/>
+        </index>
+    </element>
+</database>

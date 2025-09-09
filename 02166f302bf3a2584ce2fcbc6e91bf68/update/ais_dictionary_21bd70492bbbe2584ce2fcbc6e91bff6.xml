@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_dictionary">
+    <ais_dictionary action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <auto_refresh>24</auto_refresh>
+        <blocked_field/>
+        <case_sensitive>false</case_sensitive>
+        <data_source>x_snc_shortage_mgt_stores,x_snc_shortage_mgt_inventory_management,x_snc_shortage_mgt_sales_history,x_snc_shortage_mgt_suppliers,x_snc_shortage_mgt_product_master,x_snc_shortage_mgt_promotions</data_source>
+        <derived>true</derived>
+        <field/>
+        <label>shortage-predict-app Search Profile Default Spell Check Dictionary</label>
+        <last_derived>2025-09-08 17:50:10</last_derived>
+        <locale>en</locale>
+        <name>x_snc_shortage_mgt_shortage_predict_app_search_profile_default_spell_check_dictionary</name>
+        <publish_id>95e3c952-1658-4700-84c4-3235d01aba17</publish_id>
+        <punctuation_sensitive>false</punctuation_sensitive>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 13:48:59</sys_created_on>
+        <sys_id>21bd70492bbbe2584ce2fcbc6e91bff6</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>x_snc_shortage_mgt_shortage_predict_app_search_profile_default_spell_check_dictionary</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>ais_dictionary_21bd70492bbbe2584ce2fcbc6e91bff6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 13:49:03</sys_updated_on>
+        <type>SPELLCHECK</type>
+    </ais_dictionary>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rte_eb_field_mapping">
+    <sys_rte_eb_field_mapping action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <referenced_sys_rte_eb_entity/>
+        <source_sys_rte_eb_field display_value="sn_ihub_target_sale_date">830601092b3fe2584ce2fcbc6e91bff2</source_sys_rte_eb_field>
+        <sys_class_name>sys_rte_eb_field_mapping</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 14:25:25</sys_created_on>
+        <sys_id>c30641092b3fe2584ce2fcbc6e91bf61</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_rte_eb_definition display_value="Import Sales Hsitory_etl_ihub">30854d012b3fe2584ce2fcbc6e91bf84</sys_rte_eb_definition>
+        <sys_rte_eb_entity_mapping display_value="IHUB_TEMP_TARGET_MAPPING">070641092b3fe2584ce2fcbc6e91bf5a</sys_rte_eb_entity_mapping>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sys_rte_eb_field_mapping_c30641092b3fe2584ce2fcbc6e91bf61</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 14:25:25</sys_updated_on>
+        <target_sys_rte_eb_field display_value="販売日">3206c5852b3fe2584ce2fcbc6e91bf57</target_sys_rte_eb_field>
+    </sys_rte_eb_field_mapping>
+</record_update>

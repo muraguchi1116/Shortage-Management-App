@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="59cdf4492bbbe2584ce2fcbc6e91bfe6" sys_domain="global" table="x_snc_shortage_mgt_stores" version="3" view="workspace-欠品予測対応アプリ-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>a28da3e92b7f6e584ce2fcbc6e91bfcd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_created_on</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>228da3e92b7f6e584ce2fcbc6e91bfce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_mod_count</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>2a8da3e92b7f6e584ce2fcbc6e91bfce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>228da3e92b7f6e584ce2fcbc6e91bfcf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>store_name</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>2a8da3e92b7f6e584ce2fcbc6e91bfcf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>store_type</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>228da3e92b7f6e584ce2fcbc6e91bfd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>address</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 15:54:10</sys_created_on>
+            <sys_id>2a8da3e92b7f6e584ce2fcbc6e91bfd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_shortage_mgt_stores" sys_domain="global" view="3eadf80913bbe2586ab1c681350429e9">59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 15:54:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_snc_shortage_mgt_stores</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-03 13:49:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_shortage_mgt_stores</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+            <sys_update_name>sys_ui_section_59cdf4492bbbe2584ce2fcbc6e91bfe6</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-03 13:49:14</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace 欠品予測対応アプリ 0" name="workspace-欠品予測対応アプリ-0">3eadf80913bbe2586ab1c681350429e9</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

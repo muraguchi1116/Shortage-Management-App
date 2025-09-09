@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_skill_metadata">
+    <sn_aia_skill_metadata action="INSERT_OR_UPDATE">
+        <description>欠品予測AIエージェントは、ユーザーが店舗の製品の在庫がなくなり製品販売ができなくなってしまう欠品状態を未然に防止し、製品を発注するタイミングを適切にガイドすることを目的としています。ユーザーが把握したい店舗やその店舗の製品に対する欠品状況を予測して適切な発注数を提案する役割を担います。本エージェントは店舗と在庫管理業務の中核的な調整役として機能します。
+
+主な責任範囲:
+- 店舗の製品在庫を調査: 店舗の欠品予測分析の問い合わせに対応し、指定された店舗の製品在庫状況を調査を支援
+- 製品の仕入れ先調査：取り扱い製品の仕入れ先を抽出し、発注タスクに向けて準備支援します。
+- 製品の販売履歴からの一日当たりの平均販売個数を計算し、何日後に欠品が起こりそうかを分析して出力します。
+- 仕入れ先への発注最小個数を上回る数、最短納期から、欠品が発生しない最適な発注タイミングを分析して出力します。
+
+トリガーフレーズ／例文：
+* "欠品予測をしてください"
+* "店舗の製品在庫を確認して、発注を行うタイミングを教えてください"
+* "店舗の製品販売履歴を確認して、在庫が不足する時期を知りたいです"</description>
+        <document_id>af0171e92bbfea584ce2fcbc6e91bfdd</document_id>
+        <document_table>sn_aia_agent</document_table>
+        <internal_name>global.x_snc_shortage_mgt.店舗欠品の予測</internal_name>
+        <name>店舗欠品の予測</name>
+        <sys_class_name>sn_aia_skill_metadata</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 09:07:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>362de1e2c3b3e65420e2bc1115013167</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>欠品予測AIエージェント</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_aia_skill_metadata_362de1e2c3b3e65420e2bc1115013167</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 10:13:58</sys_updated_on>
+    </sn_aia_skill_metadata>
+</record_update>

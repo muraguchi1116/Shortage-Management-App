@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b1360d092b3fe2584ce2fcbc6e91bfad" extends="sys_import_set_row" label="Import Sales Hsitory" max_length="40" name="x_snc_shortage_mgt_ihub_import_aa04c1012b3fe2584ce2fcbc6e91bf81" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=販売日 ハンバイビ" label="販売日 ハンバイビ" max_length="40" name="u_rplcd_n_ascii_1064265446" type="glide_date"/>
+        <element attributes="import_attribute_name=販売数量 ハンバイスウリョウ" label="販売数量 ハンバイスウリョウ" max_length="40" name="u_rplcd_n_ascii_155703654" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=店舗ID テンポ" label="店舗ID テンポ" max_length="40" name="u_rplcd_n_ascii_1277564531" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=製品ID セイヒン" label="製品ID セイヒン" max_length="40" name="u_rplcd_n_ascii_1529040377" type="string"/>
+    </element>
+</database>

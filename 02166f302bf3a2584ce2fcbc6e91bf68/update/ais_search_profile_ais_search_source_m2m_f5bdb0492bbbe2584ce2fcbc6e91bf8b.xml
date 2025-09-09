@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="shortage-predict-app Search Profile">72ad3c0966bbe258ef72059a956c9c30</profile>
+        <search_source display_value="Product Master">f5bdb0492bbbe2584ce2fcbc6e91bf88</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 13:49:00</sys_created_on>
+        <sys_id>f5bdb0492bbbe2584ce2fcbc6e91bf8b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>shortage-predict-app Search Profile.Product Master</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_f5bdb0492bbbe2584ce2fcbc6e91bf8b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 13:49:00</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>

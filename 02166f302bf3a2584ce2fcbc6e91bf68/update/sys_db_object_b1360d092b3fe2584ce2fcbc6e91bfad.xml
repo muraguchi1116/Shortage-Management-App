@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <access/>
+        <actions_access>false</actions_access>
+        <alter_access>false</alter_access>
+        <caller_access/>
+        <client_scripts_access>false</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>false</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_df_table>false</is_df_table>
+        <is_document_table>false</is_document_table>
+        <is_extendable>false</is_extendable>
+        <label>Import Sales Hsitory</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_snc_shortage_mgt_ihub_import_aa04c1012b3fe2584ce2fcbc6e91bf81</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class display_value="Import Set Row" name="sys_import_set_row">40128e1693112210186eb3a8e7373cb3</super_class>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 14:26:09</sys_created_on>
+        <sys_id>b1360d092b3fe2584ce2fcbc6e91bfad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Shortage Mgt Ihub Import Aa04c1012b3fe2584ce2fcbc6e91bf81</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sys_db_object_b1360d092b3fe2584ce2fcbc6e91bfad</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 14:26:09</sys_updated_on>
+        <update_access>false</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+</record_update>

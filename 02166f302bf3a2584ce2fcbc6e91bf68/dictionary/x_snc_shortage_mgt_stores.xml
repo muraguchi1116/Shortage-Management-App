@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="65fc3f782bbba2584ce2fcbc6e91bfca" label="Stores" max_length="40" name="x_snc_shortage_mgt_stores" text_index="true" type="collection">
+        <element choice="1" label="店舗種別" max_length="40" name="store_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="フランチャイズ" sequence="1" value="franchise"/>
+                <element inactive_on_update="false" label="直営店" sequence="0" value="directory_managed"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="店舗名" max_length="40" name="store_name" type="string"/>
+        <element label="住所" max_length="40" name="address" type="string"/>
+    </element>
+</database>

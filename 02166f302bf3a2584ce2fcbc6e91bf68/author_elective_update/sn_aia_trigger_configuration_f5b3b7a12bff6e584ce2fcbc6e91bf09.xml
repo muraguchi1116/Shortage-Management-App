@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_trigger_configuration">
+    <sn_aia_trigger_configuration action="DELETE">
+        <active>true</active>
+        <business_rule/>
+        <channel display_value="Now Assist パネル">b023fcb3537321106167ddeeff7b12a8</channel>
+        <condition table="x_snc_shortage_mgt_shortage_predict_task_txn">active=true<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <description/>
+        <enable_discovery>false</enable_discovery>
+        <internal_name/>
+        <name>新規レコード作成および更新時</name>
+        <objective_template><![CDATA[Help me resolve ${number}]]></objective_template>
+        <portal/>
+        <profile/>
+        <run_as>opened_by</run_as>
+        <run_as_script/>
+        <run_dayofmonth/>
+        <run_dayofweek/>
+        <run_period/>
+        <run_start/>
+        <run_time/>
+        <show_notifications>false</show_notifications>
+        <sys_class_name>sn_aia_trigger_configuration</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 16:21:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>f5b3b7a12bff6e584ce2fcbc6e91bf09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_shortage_mgt_shortage_predict_task_txn</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_aia_trigger_configuration_f5b3b7a12bff6e584ce2fcbc6e91bf09</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 16:21:08</sys_updated_on>
+        <target_table>x_snc_shortage_mgt_shortage_predict_task_txn</target_table>
+        <trigger_flow/>
+        <trigger_flow_definition_type>record_create_or_update</trigger_flow_definition_type>
+        <usecase display_value="欠品予測対応エージェント型ワークフロー">363377612bff6e584ce2fcbc6e91bf23</usecase>
+    </sn_aia_trigger_configuration>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</application>
+        <file_path/>
+        <instance_id>d43d719e3b112e5016e44a8aa4e45a2b</instance_id>
+        <instance_name>yokouragu02</instance_name>
+        <name>sn_aia_trigger_configuration_f5b3b7a12bff6e584ce2fcbc6e91bf09</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sn_aia_trigger_configuration"&gt;&lt;sn_aia_trigger_configuration action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;business_rule/&gt;&lt;channel display_value="Now Assist パネル"&gt;b023fcb3537321106167ddeeff7b12a8&lt;/channel&gt;&lt;condition table="x_snc_shortage_mgt_shortage_predict_task_txn"&gt;active=true&lt;item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;&lt;/condition&gt;&lt;description/&gt;&lt;enable_discovery&gt;false&lt;/enable_discovery&gt;&lt;internal_name/&gt;&lt;name&gt;新規レコード作成および更新時&lt;/name&gt;&lt;objective_template&gt;&lt;![CDATA[Help me resolve ${number}]]&gt;&lt;/objective_template&gt;&lt;portal/&gt;&lt;profile/&gt;&lt;run_as&gt;opened_by&lt;/run_as&gt;&lt;run_as_script/&gt;&lt;run_dayofmonth/&gt;&lt;run_dayofweek/&gt;&lt;run_period/&gt;&lt;run_start/&gt;&lt;run_time/&gt;&lt;show_notifications&gt;false&lt;/show_notifications&gt;&lt;sys_class_name&gt;sn_aia_trigger_configuration&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-05 16:21:08&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_id&gt;f5b3b7a12bff6e584ce2fcbc6e91bf09&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;x_snc_shortage_mgt_shortage_predict_task_txn&lt;/sys_name&gt;&lt;sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt"&gt;02166f302bf3a2584ce2fcbc6e91bf68&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="欠品予測対応アプリ"&gt;02166f302bf3a2584ce2fcbc6e91bf68&lt;/sys_scope&gt;&lt;sys_update_name&gt;sn_aia_trigger_configuration_f5b3b7a12bff6e584ce2fcbc6e91bf09&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-05 16:21:08&lt;/sys_updated_on&gt;&lt;target_table&gt;x_snc_shortage_mgt_shortage_predict_task_txn&lt;/target_table&gt;&lt;trigger_flow/&gt;&lt;trigger_flow_definition_type&gt;record_create_or_update&lt;/trigger_flow_definition_type&gt;&lt;usecase display_value="欠品予測対応エージェント型ワークフロー"&gt;363377612bff6e584ce2fcbc6e91bf23&lt;/usecase&gt;&lt;/sn_aia_trigger_configuration&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1309619500</payload_hash>
+        <record_name>x_snc_shortage_mgt_shortage_predict_task_txn</record_name>
+        <reverted_from/>
+        <source>0216af382b37a2584ce2fcbc6e91bf52</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 16:21:08</sys_created_on>
+        <sys_id>f5b3b7a12bff6e584ce2fcbc6e91bf0c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991aae846f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 16:21:08</sys_updated_on>
+        <type>AIA Trigger Configuration</type>
+        <update_guid>b9b3b7a1b0ff6e586e751c1b31312b0b</update_guid>
+        <update_guid_history>b9b3b7a1b0ff6e586e751c1b31312b0b:-1309619500</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_shortage_mgt_shortage_predict_task_txn">fca9a9a2c373e65420e2bc1115013150</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 08:51:48</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_trigger_configuration">sn_aia_trigger_configuration</sys_db_object>
+        <sys_id>20e1b1d1bab24de18c4fc5cc28aacee9</sys_id>
+        <sys_metadata>f5b3b7a12bff6e584ce2fcbc6e91bf09</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_shortage_mgt_shortage_predict_task_txn</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_scope_delete display_value="">6399a72f57374c8882f5a8d18b8bbfa9</sys_scope_delete>
+        <sys_update_name>sn_aia_trigger_configuration_f5b3b7a12bff6e584ce2fcbc6e91bf09</sys_update_name>
+        <sys_update_version display_value="sn_aia_trigger_configuration_f5b3b7a12bff6e584ce2fcbc6e91bf09">f5b3b7a12bff6e584ce2fcbc6e91bf0c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 08:51:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

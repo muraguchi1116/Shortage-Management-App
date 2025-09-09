@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_robust_import_set_transformer">
+    <sys_robust_import_set_transformer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <batch_size>10</batch_size>
+        <description>RTE definition for Import Sales Hsitory</description>
+        <name>Import Sales Hsitory_rte_ihub</name>
+        <properties/>
+        <robust_transform_engine display_value="Import Sales Hsitory_etl_ihub">30854d012b3fe2584ce2fcbc6e91bf84</robust_transform_engine>
+        <source_table>x_snc_shortage_mgt_ihub_import_aa04c1012b3fe2584ce2fcbc6e91bf81</source_table>
+        <sys_class_name>sys_robust_import_set_transformer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-03 14:23:05</sys_created_on>
+        <sys_id>bc85c1852b3fe2584ce2fcbc6e91bff5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Import Sales Hsitory_rte_ihub</sys_name>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sys_robust_import_set_transformer_bc85c1852b3fe2584ce2fcbc6e91bff5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-03 14:23:05</sys_updated_on>
+        <verbose>false</verbose>
+    </sys_robust_import_set_transformer>
+</record_update>

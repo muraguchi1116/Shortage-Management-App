@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>店舗IDを指定し製品毎の現在の在庫量を抽出します</description>
+        <input_schema>[]</input_schema>
+        <name>Get Current Product Stok</name>
+        <record_type>custom</record_type>
+        <script><![CDATA[(function(inputs) {
+// only string inputs are allowed 
+// return outputs object where the keys in it are understandable by LLM
+})(inputs);]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:14:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>bbb65f652bf76e584ce2fcbc6e91bf55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Get Current Product Stok</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="欠品予測対応アプリ" source="x_snc_shortage_mgt">02166f302bf3a2584ce2fcbc6e91bf68</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="欠品予測対応アプリ">02166f302bf3a2584ce2fcbc6e91bf68</sys_scope>
+        <sys_update_name>sn_aia_tool_bbb65f652bf76e584ce2fcbc6e91bf55</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:14:35</sys_updated_on>
+        <target_document>ee4092a52bb72e584ce2fcbc6e91bf19</target_document>
+        <target_document_table>sys_hub_flow</target_document_table>
+        <type>subflow</type>
+    </sn_aia_tool>
+</record_update>
